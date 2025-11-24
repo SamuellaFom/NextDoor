@@ -1,0 +1,87 @@
+services:
+  postgres-pa:
+    image: postgres:alpine
+    restart: always
+    container_name: postgres_db_pa
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: ${DB_USER}  
+      POSTGRES_PASSWORD: ${DB_PASSWORD}  
+      POSTGRES_DB: ${DB_NAME}
+    volumes:
+      - postgres_pa_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - app-net
+
+  mongo-pa:
+    image: mongo:latest
+    restart: always
+    container_name: mongo_db_pa
+    ports:
+      - 27017:27017
+    volumes:
+      - mongo_pa_data:/data/db
+    networks:
+      - app-net
+
+  neo4j-pa:
+    image: neo4j:latest
+    restart: always
+    environment:
+      NEO4J_AUTH: "${NEO_USERNAME}/${NEO_PASSWORD}"
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    container_name: neo_db_pa
+    volumes:
+      - neo4j_pa_logs:/logs
+      - neo4j_pa_config:/config
+      - neo4j_pa_data:/data
+      - neo4j_pa_plugins:/plugins
+    
+  app-pa:
+    build:
+      context: ./API
+      dockerfile: Dockerfile
+    container_name: app_api
+    restart: always
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./API/.env.production
+    depends_on:
+      - postgres-pa
+      - mongo-pa
+      - neo4j-pa
+    command: npm run start:prod
+    networks:
+      - app-net
+  
+  front-pa:
+    build:
+      context: ./ND-APP
+      dockerfile: Dockerfile
+    container_name: app_front
+    env_file:
+      - ./ND-APP/.env.production
+    ports:
+      - "8080:80"
+    depends_on:
+      - app-pa
+    restart: always
+    networks:
+      - app-net
+
+volumes:
+  postgres_pa_data:
+  mongo_pa_data:
+  neo4j_pa_logs:
+  neo4j_pa_config:
+  neo4j_pa_data:
+  neo4j_pa_plugins:
+
+networks:
+  app-net:

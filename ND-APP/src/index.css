@@ -1,0 +1,7 @@
+/* ACTION BUTTON MODAL */
+.actiondisplay {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5;
+  align-items: center;
+}

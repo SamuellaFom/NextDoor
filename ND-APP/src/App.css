@@ -1,0 +1,52 @@
+button.fab {
+  position: fixed !important;
+  bottom: 2rem !important;
+  background-color: #0dcaf0 !important;
+  color: white !important;
+  right: 2rem !important;
+  width: 60px !important;
+  height: 60px !important;
+  font-size: 1.5rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 1050 !important;
+}
+
+button.fab:hover {
+  background-color: white !important;
+  color: #0dcaf0 !important;
+}
+
+/* TAB CSS */
+.custom-tabs {
+  display: flex !important;
+  gap: 1rem !important;
+  border-bottom: 2px solid #e3e8ee !important;
+  padding-bottom: 0.25rem !important;
+}
+
+.custom-tabs .nav-link {
+  background-color: transparent !important;
+  border: 2px solid transparent !important;
+  color: #6c757d !important;
+  font-weight: 600 !important;
+  padding: 0.55rem 1.3rem !important;
+  border-radius: 0.75rem !important;
+  transition: all 0.3s ease !important;
+  font-size: 1rem !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+}
+
+.custom-tabs .nav-link:hover {
+  background-color: #f0f4ff !important;
+  color: #495057 !important;
+}
+
+.custom-tabs .nav-link.active {
+  background-color: #ced4da !important;
+  color: #212529 !important;
+}

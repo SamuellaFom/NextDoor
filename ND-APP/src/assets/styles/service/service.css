@@ -1,0 +1,43 @@
+.categories-container {
+  text-align: center;
+  padding: 40px;
+  font-family: sans-serif;
+}
+
+.categories-container h2 {
+  margin-bottom: 40px;
+  font-weight: 500;
+  color: #555;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  justify-items: center;
+}
+
+.category-card {
+  background-color: #e9effa;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  width: 220px;
+  transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+.category-card h5 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.category-icon {
+  font-size: 50px;
+}

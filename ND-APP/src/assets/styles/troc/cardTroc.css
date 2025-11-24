@@ -1,0 +1,80 @@
+.card-troc {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  color: #212529;
+  transition: transform 0.2s ease;
+  height: 100%;
+}
+
+.card-troc:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+.card-troc-title {
+  font-weight: 700;
+  margin: 0 0 2px 0;
+  color: #212529;
+}
+
+.card-troc-subinfo {
+  font-size: 0.85rem;
+  color: #6c757d;
+  line-height: 1.2;
+}
+
+.card-troc-description {
+  font-size: 0.9rem;
+  color: #212529;
+  line-height: 1.25; 
+  margin: 0.4rem 0 0.6rem 0;
+  flex-grow: 1;
+}
+
+.card-troc-section {
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+  color: #495057;
+}
+
+.card-troc-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.8rem;
+  margin-top: 0.4rem;
+}
+
+.card-troc-tag {
+  background-color: #60A5FA;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  font-weight: 500;
+  font-size: 0.75rem;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.card-event__btn {
+  border-radius: 999px;
+  font-size: 0.75rem;
+  padding: 0.35rem 1rem;
+  min-width: 110px;
+}
+
+.card-troc-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-event__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+}

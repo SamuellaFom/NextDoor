@@ -1,0 +1,79 @@
+.card-service {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  color: #212529;
+  transition: transform 0.2s ease;
+  height: 100%;
+}
+
+.card-service:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-service-title {
+  font-weight: 700;
+  margin: 0 0 2px 0;
+  color: #212529;
+}
+
+.card-service-subinfo {
+  font-size: 0.85rem;
+  color: #6c757d;
+  line-height: 1.2;
+}
+
+.card-service-description {
+  font-size: 0.9rem;
+  color: #212529;
+  line-height: 1.25;
+  margin: 0.4rem 0 0.6rem 0;
+}
+
+.card-service-section {
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+  color: #495057;
+}
+
+.service-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid #eee;
+}
+
+.btn-outline-primary {
+  border-radius: 999px;
+  font-size: 0.75rem;
+  padding: 0.35rem 1rem;
+}
+
+.badge-service {
+  background-color: #8B7CF6
+}
+
+.card-event__btn {
+  border-radius: 999px;
+  font-size: 0.75rem;
+  padding: 0.35rem 1rem;
+  min-width: 110px;
+}
+
+.card-service-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-event__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+}
